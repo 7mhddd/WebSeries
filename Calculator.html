@@ -1,0 +1,115 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        input, select {
+            padding: 8px;
+            margin: 5px;
+            font-size: 16px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <form>
+        Value 1: <input type="number" id="v1" placeholder="Enter first number"><br><br>
+        Value 2: <input type="number" id="v2" placeholder="Enter second number"><br><br>
+        Result: <input type="number" id="res" readonly><br><br>
+        <select id="Action" onchange="calculate()">
+            <option value="sel">Select Operation</option>
+            <option value="ADD">ADD</option>
+            <option value="SUB">SUB</option>
+            <option value="MUL">MUL</option>
+            <option value="DIV">DIV</option>
+        </select>
+    </form>
+
+    <script>
+        function calculate() {
+            var v1 = document.getElementById("v1").value;
+            var v2 = document.getElementById("v2").value;
+            var action = document.getElementById("Action").value;
+            var resultField = document.getElementById("res");
+
+            if (v1 === "" || v2 === "") {
+                resultField.value = "";
+                return;
+            }
+
+            var num1 = parseFloat(v1);
+            var num2 = parseFloat(v2);
+
+            if (isNaN(num1) || isNaN(num2)) {
+                resultField.value = "Invalid input";
+                return;
+            }
+            
+            if (action === "ADD") {
+                resultField.value = num1 + num2;
+            } else if (action === "SUB") {
+                resultField.value = num1 - num2;
+            } else if (action === "MUL") {
+                resultField.value = num1 * num2;
+            } else if (action === "DIV") {
+                if (num2 === 0) {
+                    resultField.value = "Cannot divide by zero";
+                } else {
+                    resultField.value = num1 / num2;
+                }
+            } else {
+                resultField.value = "";
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<h2>User Info</h2>
+<p id="demo"></p>
+
+<script>
+// JSON data
+let user = {
+  "name": "Ali",
+  "age": 16,
+  "city": "Bagh"
+};
+
+// Show JSON data in HTML
+document.getElementById("demo").innerHTML =
+  "Name: " + user.name + "<br>" +
+  "Age: " + user.age + "<br>" +
+  "City: " + user.city;
+</script>
+
+</body>
+</html> -->
+<html>
+<body>
+<div id="placeholder">……</div>
+<script>
+        var data={"firstName":"Ali"};
+        document.getElementById("placeholder").innerHTML=data.firstName;
+</script>
+
+</body>
+
+</html>
+

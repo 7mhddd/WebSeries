@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Learning Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .box {
+      background:rgb(211, 211, 218);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #4CAF50;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #07e8f8;
+    }
+
+    #output {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #fdfbfb;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>JavaScript Interaction Demo</h2>
+    <p>Click the button to see JavaScript in action!</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <div id="output"></div>
+  </div>
+
+  <script>
+    function showMessage() {
+      const message = "Hello! You just ran JavaScript 🎉";
+      document.getElementById("output").innerText = message;
+    }
+  </script>
+
+</body>
+</html>

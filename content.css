@@ -1,0 +1,33 @@
+#nav{
+    text-align: center;
+    background-color: aqua;
+    height: 60px;
+    width: 100%;
+}
+.navBar{
+    height: 50px;margin: 0;padding: 0;
+}
+.navBar li{
+    height: auto; width: 140px;
+    float: left;
+    list-style: none;
+    font: normal bold 13px;
+    padding: 0;margin: 0;
+    background: black;
+}
+.navBar a{
+    padding: 18px; border-left:1px solid green;
+    text-decoration: none;
+    float: left;
+    color: white;
+    display: block;
+}
+/* .navBar li:hover, a:hover{background: black;}
+.navBar li:ul {display: none;height: auto;}
+.navBar li:hover ul{display: block;}
+.navBar li ul li{background: green;}
+.navBar li ul li a{border-left: 1px solid white;
+border-top: 1px solid green;
+border-bottom: 1px solid green;
+border-right: 1px solid black; } 
+.navBar li ul li a:hover{background: pink;} */

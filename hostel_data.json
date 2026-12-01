@@ -1,0 +1,30 @@
+{
+  "rooms": {
+    "D001": {
+      "room_id": "D001",
+      "room_type": "Dormitory",
+      "capacity": 8,
+      "price_per_night": 25.0,
+      "status": "Available",
+      "current_guests": []
+    },
+    "P001": {
+      "room_id": "P001",
+      "room_type": "Private",
+      "capacity": 2,
+      "price_per_night": 80.0,
+      "status": "Available",
+      "current_guests": []
+    },
+    "S001": {
+      "room_id": "S001",
+      "room_type": "Shared",
+      "capacity": 4,
+      "price_per_night": 45.0,
+      "status": "Available",
+      "current_guests": []
+    }
+  },
+  "guests": {},
+  "bookings": {}
+}

@@ -1,0 +1,21 @@
+body {
+    border: 2px solid seagreen;
+}
+
+#main {
+    width: 100%;
+}
+
+#header {
+    width: auto;
+    background-color: rgb(245, 5, 5);
+    height: auto;
+    text-align: center;
+    padding: 20px;
+}
+#nav {
+    background-color: rgb(9, 210, 236);
+    text-align: center;
+    padding: 15px;
+}
+
